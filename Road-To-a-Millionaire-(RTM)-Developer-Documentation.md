@@ -1,5 +1,3 @@
-# Road To a Millionaire (RTM) Developer Documentation
-
 ### Introduction
 
 Welcome to the official developer documentation for RTM, an advanced SaaS financial tracker crafted to elevate the way we manage and comprehend financial data internally. This documentation is exclusively intended for developers who have access to the repository, providing detailed insights into the architecture, development processes, and internal workings of the application.
