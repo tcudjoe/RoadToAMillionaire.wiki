@@ -17,7 +17,7 @@ RTM is a sophisticated financial tracking solution built to streamline internal 
 If you are a developer with access to this repository, here are essential steps to get started:
 
 1. [Clone the Repository](https://github.com/tcudjoe/RoadToAMillionaire) - Clone the project repository to your local development environment.
-2. [Setup Instructions](#) - Follow the setup instructions to configure your development environment.
+2. [Setup Instructions](https://github.com/tcudjoe/RoadToAMillionaire/wiki/Setting-Up-RTM-on-your-local-device) - Follow the setup instructions to configure your development environment.
 3. [Contribution Guidelines](#) - Learn how to contribute effectively to RTM.
 
 We appreciate your dedication to RTM, and we believe that this documentation will be a valuable resource as we collectively work towards optimiSing and expanding our financial tracking capabilities.
